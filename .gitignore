@@ -1,0 +1,22 @@
+# Dependencies
+node_modules/
+
+# Rendered videos and stills
+out/
+
+# Remotion cache / build
+.remotion/
+build/
+
+# Env & secrets
+.env
+.env.*
+
+# OS / editor
+.DS_Store
+.vscode/
+.idea/
+
+# Logs
+*.log
+npm-debug.log*
